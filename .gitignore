@@ -1,0 +1,18 @@
+# усе ігноруємо, далі відкриваємо лише те, що здається
+/*
+!/.gitignore
+!/README.md
+!/eda_v2.ipynb
+!/folds.csv
+!/train_audio_lengths.csv
+
+!/src/
+/src/*
+!/src/*.py
+
+!/notebooks/
+/notebooks/*
+!/notebooks/01_data_checks.ipynb
+!/notebooks/03_experiments.ipynb
+!/notebooks/train_kaggle.ipynb
+!/notebooks/inference_kaggle.ipynb
